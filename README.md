@@ -1,7 +1,7 @@
 # Pulse
 
 Pulse is een moderne, toegankelijke muziekmethode voor middelbare scholieren.
-Het doel van Pulse is om muziek begrijpelijk, creatief en relevant te maken voor deze generatie — zonder de afstandelijke stijl van traditionele theorieboeken.
+Het doel van Pulse is om muziek begrijpelijk, creatief en relevant te maken voor deze generatie - zonder de afstandelijke stijl van traditionele theorieboeken.
 
 #### Pulse combineert:
 
