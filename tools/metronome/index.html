@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pulse Metronome</title>
+
+  <link rel="icon" href="/assets/images/favicon.ico">
+
+  <link rel="stylesheet" href="/assets/css/colors.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/utilities.css">
+  <link rel="stylesheet" href="./metronome.css">
+</head>
+<body>
+
+<div id="header"></div>
+
+<main class="container center">
+<div class="metronome">
+
+  <!-- BPM -->
+  <div class="tempo">
+    <button id="minus">-</button>
+    <input id="bpmInput" type="text" value="120">
+    <button id="plus">+</button>
+  </div>
+
+  <input id="bpmSlider" type="range" min="30" max="240" value="120">
+
+  <!-- Maatsoort -->
+  <div>
+    <input id="beatsPerBar" type="number" value="4" min="1">
+    <select id="noteValue">
+      <option value="4">4</option>
+      <option value="8">8</option>
+    </select>
+  </div>
+
+  <!-- Subdivisions -->
+  <select id="subdiv">
+    <option value="1">Quarter</option>
+    <option value="2">8th</option>
+    <option value="3">Triplets</option>
+    <option value="4">16th</option>
+  </select>
+
+  <!-- Lights -->
+  <div id="lights"></div>
+
+  <!-- Controls -->
+  <button id="startBtn">Start</button>
+  <button id="tapBtn">Tap</button>
+
+</div>
+
+<script src="metronome.js"></script>
+</main>
+
+<div id="footer"></div>
+
+<script src="/assets/js/components.js"></script>
+<script src="./metronome.js"></script>
+</body>
+</html>

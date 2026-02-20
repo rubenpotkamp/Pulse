@@ -1,0 +1,13 @@
+:root {
+  --bg: #0b0f1a;
+  --bg-soft: #12172a;
+
+  --primary: #6a5cff;
+  --secondary: #00d4ff;
+
+  --text: #e6ebff;
+  --muted: #9aa3c7;
+
+  --glow-blue: 0 0 20px rgba(0, 212, 255, 0.5);
+  --glow-purple: 0 0 20px rgba(106, 92, 255, 0.5);
+}
